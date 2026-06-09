@@ -1,0 +1,3793 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jira</title>
+    <meta http-equiv="Content-Type" Content="application/vnd.ms-word; charset=UTF-8">
+        <style type="text/css">
+
+.tableBorder, .grid
+{
+    background-color: #fff;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableBorder td, .grid td
+{
+    vertical-align: top;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+.noPadding
+{
+    padding: 0 !important;
+}
+
+h3 .subText
+{
+    font-size: 60%;
+    font-weight: normal;
+}
+
+.tabLabel
+{
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-bottom:none;
+    padding: 2px;
+    display: inline;
+}
+
+td.blank
+{
+    padding: 0;
+    margin: 0;
+}
+
+.blank td
+{
+    border: none;
+}
+
+#descriptionArea
+{
+    margin: 0;
+    padding: 2px;
+    border: 1px solid #ccc;
+}
+
+hr
+{
+    border-top:1px solid #aaa;
+}
+
+hr.fullcontent
+{
+  height: 15px;
+  padding: 10px 0;
+  background: #fff url('https://amluis.atlassian.net/images/icons/hr.gif') no-repeat scroll center;
+}
+
+</style>
+
+</head>
+<body>
+
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-18]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-18">Lógica Punto Azul: El punto azul indicador en la pestaña &quot;Mis pedidos&quot; está siempre visible, independientemente de si hay pedidos nuevos sin visualizar.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10141-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Menor/Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LPA-008</p>
+
+<p><b>Descripción:</b><br/>
+El punto azul indicador en la pestaña "Mis pedidos", que según los requisitos (página 10, punto 13) debe aparecer si hay tarjetas que no han sido visualizadas en dicha pestaña (típicamente después de aceptar un nuevo pedido desde "Todos los pedidos"), se muestra permanentemente activo. Este indicador aparece incluso cuando no hay pedidos activos recién aceptados o cuando la pestaña "Mis pedidos" ha sido visitada y todos sus contenidos visualizados.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Repartidor inicia sesión.</li>
+	<li>Observar la pestaña "Mis pedidos".
+	<ul>
+		<li>Escenario A: No hay pedidos aceptados en "Mis pedidos".</li>
+		<li>Escenario B: Hay pedidos en "Mis pedidos" pero ya han sido visualizados.</li>
+		<li>Escenario C: Aceptar un nuevo pedido desde "Todos los pedidos" y, sin navegar a "Mis pedidos", observar la pestaña.</li>
+		<li>Escenario D: Aceptar un nuevo pedido, navegar a "Mis pedidos" (el punto debería desaparecer), luego navegar de vuelta a "Todos los pedidos" y observar de nuevo la pestaña "Mis pedidos".</li>
+	</ul>
+	</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b></p>
+
+<ol>
+	<li>El punto azul indicador en la pestaña "Mis pedidos" solo debe aparecer si hay pedidos en esa pestaña que no han sido visualizados por el repartidor desde que fueron aceptados o movidos allí.</li>
+	<li>Una vez que el repartidor navega a la pestaña "Mis pedidos" y visualiza su contenido, el punto azul debería desaparecer.</li>
+	<li>Si no hay pedidos nuevos o no visualizados en "Mis pedidos", el punto azul no debería estar presente.</li>
+	<li>La aplicación no debe transicionar automáticamente a la pestaña "Mis pedidos" solo por la aparición del punto azul (esto parece funcionar según el caso de prueba, el fallo es la persistencia del punto).</li>
+</ol>
+
+
+<p><b>Resultado Actual:</b><br/>
+El punto azul indicador en la pestaña "Mis pedidos" está siempre visible (activo). No desaparece después de visualizar los pedidos en "Mis pedidos" y está presente incluso cuando no hay pedidos nuevos o no visualizados que justifiquen su aparición.</p>
+
+<p><b>Notas:</b><br/>
+La persistencia del punto azul puede llevar al usuario a creer que siempre hay algo nuevo o no leído en "Mis pedidos", disminuyendo la utilidad del indicador.</p>
+
+<hr />
+
+<p>thumb_upthumb_down</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-17]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-17"> Notificaciones Push: Acción al tocar notificación &quot;2 horas restantes&quot; no puede probarse (Bloqueado por AM-TC-NOT-001).</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10140-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor (dependiente del bloqueo)</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-NOT-003</p>
+
+<p><b>Descripción:</b><br/>
+Dado que la notificación push de "2 horas restantes" no se está recibiendo (ver error AM-TC-NOT-001), no es posible probar la funcionalidad esperada al tocar dicha notificación desde la bandeja del sistema (abrir la app y navegar a "Mis pedidos").</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Intentar generar la notificación push según los pasos de AM-TC-NOT-001.</li>
+	<li>Asegurar que la app Urban Scooter esté cerrada o en segundo plano.</li>
+	<li>(Si la notificación se recibiera) Tocarla desde la bandeja de notificaciones.</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Si la notificación se recibiera y se tocara:</p>
+
+<ol>
+	<li>La app Urban Scooter se abriría o pasaría a primer plano.</li>
+	<li>La app navegaría automáticamente a la pestaña "Mis pedidos".</li>
+</ol>
+
+
+<p><b>Resultado Actual:</b><br/>
+La notificación no se recibe, impidiendo probar la acción al tocarla. Este caso falla como consecuencia directa del fallo en AM-TC-NOT-001.</p>
+
+<p><b>Notas:</b> Este error está bloqueado por AM-TC-NOT-001.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-16]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-16"> Notificaciones Push: Contenido de notificación &quot;2 horas restantes&quot; no puede verificarse (Bloqueado por AM-TC-NOT-001).</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10139-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor (dependiente del bloqueo)</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-NOT-002</p>
+
+<p><b>Descripción:</b><br/>
+Debido a que la notificación push de "2 horas restantes" no se recibe (ver error AM-TC-NOT-001), es imposible verificar si su contenido coincide con el especificado en los requisitos: "2 horas hasta el final del pedido. Se debe completar el pedido "<span class="error">&#91;Dirección del pedido específico&#93;</span>". Si no llegas a tiempo, contacta a soporte: 0101".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Intentar generar la notificación push según los pasos de AM-TC-NOT-001.</li>
+	<li>(Si la notificación se recibiera) Leer su contenido.</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Si la notificación se recibiera, su contenido sería: "2 horas hasta el final del pedido. Se debe completar el pedido "<span class="error">&#91;Dirección del pedido específico&#93;</span>". Si no llegas a tiempo, contacta a soporte: 0101".</p>
+
+<p><b>Resultado Actual:</b><br/>
+La notificación no se recibe, impidiendo la verificación de su contenido. Este caso falla como consecuencia directa del fallo en AM-TC-NOT-001.</p>
+
+<p><b>Notas:</b> Este error está bloqueado por AM-TC-NOT-001.</p>
+
+<hr />
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-15]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-15">Notificaciones Push: No se recibe notificación de &quot;2 horas restantes&quot; para completar pedido.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10138-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-NOT-001</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación no genera ni muestra la notificación push esperada cuando quedan aproximadamente 2 horas para la fecha límite de entrega de un pedido aceptado por el repartidor. Esto sucede incluso cuando el pedido se crea a través de la API para que su entrega sea inminente (ej. en las próximas 2 horas). El repartidor no recibe la alerta crucial sobre el tiempo restante.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Repartidor inicia sesión y acepta un pedido.</li>
+	<li>Asegurar que la entrega del pedido sea para el día actual y que falten menos de 2 horas y 1 minuto para las 11:59 p.m. (ej. son las 9:58 p.m. o se crea un pedido vía API con tiempo de entrega en ~2 horas).</li>
+	<li>Esperar/Observar la recepción de una notificación push.</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se recibe una notificación push en el dispositivo.</p>
+
+<p><b>Resultado Actual:</b><br/>
+No se recibe ninguna notificación push. Por más que el pedido sea creado para entrega en dos horas y se verifique en API, la aplicación no está generando ninguna notificación de entrega para el repartidor.</p>
+
+<hr />
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-14]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-14"> Aceptar Pedido: No se muestra mensaje de error al intentar aceptar un pedido cancelado por el usuario.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10137-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LPA-004</p>
+
+<p><b>Descripción:</b><br/>
+Si un repartidor intenta aceptar un pedido Y (sin haber actualizado su lista) que ha sido cancelado por el cliente (usuario web) momentos antes, el pedido Y correctamente no se asigna al repartidor. Sin embargo, la aplicación no le muestra el mensaje de error esperado: "No puedes aceptar el pedido. Ya ha sido aceptado por otro repartidor o repartidora, o el usuario o usuaria lo ha cancelado." El repartidor queda sin saber por qué no pudo tomar el pedido.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Repartidor inicia sesión.</li>
+	<li>Pedido Y visible en "Todos los pedidos".</li>
+	<li>El usuario (cliente web) cancela el pedido Y.</li>
+	<li>El repartidor, cuya lista no se ha actualizado y aún ve el pedido Y como disponible, toca el botón "Aceptar" para el pedido Y.</li>
+	<li>(Si aparece la confirmación "¿Deseas aceptar el pedido?", tocar "Sí").</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b></p>
+
+<ol>
+	<li>Aparece un mensaje de error: "No puedes aceptar el pedido. Ya ha sido aceptado por otro repartidor o repartidora, o el usuario o usuaria lo ha cancelado."</li>
+	<li>El pedido Y no se mueve a "Mis pedidos" del repartidor.</li>
+</ol>
+
+
+<p><b>Resultado Actual:</b><br/>
+El pedido Y no se mueve a "Mis pedidos" (CORRECTO). No se muestra ningún mensaje de error al repartidor. No se le notifica que el pedido fue cancelado.</p>
+
+<hr />
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-13]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-13"> Aceptar Pedido: No se muestra mensaje de error al intentar aceptar un pedido ya tomado por otro repartidor.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10136-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LPA-003</p>
+
+<p><b>Descripción:</b><br/>
+Si un Repartidor A intenta aceptar un pedido X (sin haber actualizado su lista) que ya ha sido aceptado momentos antes por un Repartidor B, el pedido X correctamente no se asigna al Repartidor A. Sin embargo, la aplicación no le muestra al Repartidor A el mensaje de error esperado: "No puedes aceptar el pedido. Ya ha sido aceptado por otro repartidor o repartidora, o el usuario o usuaria lo ha cancelado." El Repartidor A queda sin saber por qué no pudo tomar el pedido.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Repartidor A inicia sesión.</li>
+	<li>Repartidor B inicia sesión (otro dispositivo).</li>
+	<li>Pedido X visible en "Todos los pedidos" para ambos.</li>
+	<li>Repartidor B acepta el pedido X.</li>
+	<li>Repartidor A, cuya lista no se ha actualizado y aún ve el pedido X como disponible, toca el botón "Aceptar" para el pedido X.</li>
+	<li>(Si aparece la confirmación "¿Deseas aceptar el pedido?", tocar "Sí").</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b></p>
+
+<ol>
+	<li>Aparece un mensaje de error: "No puedes aceptar el pedido. Ya ha sido aceptado por otro repartidor o repartidora, o el usuario o usuaria lo ha cancelado."</li>
+	<li>El pedido X no se mueve a "Mis pedidos" del Repartidor A.</li>
+</ol>
+
+
+<p><b>Resultado Actual:</b><br/>
+El pedido X no se mueve a "Mis pedidos" del Repartidor A (CORRECTO). No se muestra ningún mensaje de error al Repartidor A.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-12]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-12"> Filtro Estación Metro: Se duplican nombres de estaciones en la lista de filtro cuando hay más de 8 estaciones.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10135-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LPF-005</p>
+
+<p><b>Descripción:</b><br/>
+Cuando hay pedidos disponibles en 9 o más estaciones de metro diferentes y se abre el filtro de estaciones en la pestaña "Todos los pedidos", la lista de filtro correctamente limita la vista inicial a 8 estaciones y provee una barra de desplazamiento. Sin embargo, dentro de esta lista (ya sea en la vista inicial o al hacer scroll), algunos nombres de estaciones de metro aparecen duplicados. Los requisitos implican que cada estación solo debe aparecer una vez.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Asegurar que existan pedidos no reclamados en al menos 9 estaciones de metro distintas.</li>
+	<li>Repartidor inicia sesión, va a la pestaña "Todos los pedidos".</li>
+	<li>Abrir el filtro de estación de metro.</li>
+	<li>Observar la lista de estaciones, haciendo scroll si es necesario.</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b></p>
+
+<ol>
+	<li>La lista de filtro muestra un máximo de 8 estaciones inicialmente.</li>
+	<li>Aparece una barra de desplazamiento vertical.</li>
+	<li>Cada nombre de estación de metro aparece solo UNA VEZ en la lista de filtros, sin duplicados.</li>
+</ol>
+
+
+<p><b>Resultado Actual:</b></p>
+
+<ol>
+	<li>La lista de filtro muestra un máximo de 8 estaciones inicialmente. (CORRECTO)</li>
+	<li>Aparece una barra de desplazamiento vertical. (CORRECTO)</li>
+	<li>Algunas estaciones de metro aparecen duplicadas en la lista de filtros. (INCORRECTO)</li>
+</ol>
+
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-11]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-11">arjeta de Pedido Completa: Campo &quot;Color&quot; no muestra &quot;cualquiera&quot; cuando no se especifica color en el pedido.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10134-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Menor (Cosmético/Informativo)</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LP-008</p>
+
+<p><b>Descripción:</b><br/>
+Según los requisitos (página 6), si un usuario web crea un pedido sin especificar un color, la versión completa de la tarjeta de ese pedido en la app móvil del repartidor debería mostrar "cualquiera" en el campo "Color". Actualmente, si el usuario no pide color, el campo en la app móvil refleja directamente lo que envía la API (que puede ser un campo vacío o nulo), en lugar de mostrar el texto "cualquiera".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Asegurar que un pedido sea creado por un usuario web sin especificar color.</li>
+	<li>Repartidor inicia sesión y visualiza este pedido en la lista.</li>
+	<li>Expandir la tarjeta del pedido a la versión completa.</li>
+	<li>Observar el valor del campo "Color".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+En la versión completa de la tarjeta, el campo "Color" muestra el texto "cualquiera".</p>
+
+<p><b>Resultado Actual:</b><br/>
+El campo "Color" no muestra "cualquiera". Muestra el valor real del pedido (ej. vacío) o el campo no se muestra si el valor es nulo/vacío.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-10]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-10"> Sesión: La sesión del repartidor no expira y no requiere re-login al salir y volver a entrar a la app.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                High
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10133-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Mayor</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-014</p>
+
+<p><b>Descripción:</b><br/>
+Después de que un repartidor inicia sesión y navega a la "Lista de pedidos", si sale de la aplicación (usando el botón Home del OS o cerrándola) y luego la vuelve a abrir, la aplicación no redirige a la pantalla de "Inicio de sesión". La sesión permanece activa indefinidamente, lo cual contradice el comportamiento esperado de requerir re-login tras cerrar la app o por una política de expiración de sesión.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Repartidor inicia sesión correctamente.</li>
+	<li>Navegar a la "Lista de pedidos".</li>
+	<li>Salir de la app (ej: botón Home del OS o cerrar la app desde el gestor de tareas).</li>
+	<li>Simular expiración de sesión o necesidad de re-login por política (en este caso, la simple reapertura debería ser suficiente para probar).</li>
+	<li>Volver a abrir la app.</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la pantalla "Inicio de sesión".</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación se abre directamente en la "Lista de pedidos" (o la última pantalla activa), indicando que la sesión no ha expirado y sigue activa.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-9]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-9">Login: No se muestra mensaje de error &quot;Usuario o contraseña no válido&quot; con credenciales inexistentes.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10132-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Menor</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-013</p>
+
+<p><b>Descripción:</b><br/>
+Cuando se intenta iniciar sesión con un nombre de usuario y contraseña que no existen en el sistema (ej: "NoExisteU" y "9876"), la aplicación correctamente no permite el acceso. Sin embargo, no muestra la notificación "Usuario o contraseña no válido" como se espera, dejando al usuario sin feedback sobre el fallo del intento.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "NoExisteU" en el campo "Iniciar sesión".</li>
+	<li>Ingresar "9876" en el campo "Contraseña".</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido". El usuario permanece en la pantalla de inicio de sesión.</p>
+
+<p><b>Resultado Actual:</b><br/>
+El inicio de sesión falla (correcto), pero no se muestra ninguna notificación de error. El usuario permanece en la pantalla de inicio de sesión sin saber por qué no pudo ingresar.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-8]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-8"> Login: Campo &quot;Contraseña&quot; permite inicio de sesión con 5 números (inválido largo), no muestra error.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10131-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-011</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación permite intentar e incluso completar un inicio de sesión si se ingresan 5 números en el campo "Contraseña" (ej: "12345") y un nombre de usuario válido, a pesar de que los requisitos especifican una longitud exacta de 4 caracteres. No se muestra la notificación "Usuario o contraseña no válido".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar un nombre de usuario válido (ej: "TestUser").</li>
+	<li>Ingresar "12345" (5 números) en el campo "Contraseña".</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido" porque la contraseña "12345" no tiene 4 caracteres.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión si el usuario y la contraseña "12345" son válidas en la API. No se muestra la notificación de error por formato inválido.</p>
+
+<hr />
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-7]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-7"> Login: Campo &quot;Contraseña&quot; permite inicio de sesión con 3 números (inválido corto), no muestra error.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10130-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-010</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación permite intentar e incluso completar un inicio de sesión si se ingresan 3 números en el campo "Contraseña" (ej: "123") y un nombre de usuario válido, a pesar de que los requisitos especifican una longitud exacta de 4 caracteres. No se muestra la notificación "Usuario o contraseña no válido".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar un nombre de usuario válido (ej: "TestUser").</li>
+	<li>Ingresar "123" (3 números) en el campo "Contraseña".</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido" porque la contraseña "123" no tiene 4 caracteres.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión si el usuario y la contraseña "123" son válidas en la API. No se muestra la notificación de error por formato inválido.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-6]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-6"> Login: Inicio de sesión exitoso con contraseña de longitud válida (4 números) a pesar de posible restricción más estricta en requisitos.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10129-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-009</p>
+
+<p><b>Descripción:</b><br/>
+Al intentar iniciar sesión con un nombre de usuario válido y una contraseña de 4 números (ej: "1234"), la aplicación permite el inicio de sesión. Los requisitos de la app móvil (página 18) especifican "Solo números enteros. La longitud es exactamente de 4 caracteres". El problema es similar a los del campo de usuario: la API permite estos formatos, y la app móvil no parece aplicar una validación frontend que prevenga el intento o alerte si se planeaba una restricción más específica.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar un nombre de usuario válido (ej: "TestUser").</li>
+	<li>Ingresar "1234" (4 números) en el campo "Contraseña".</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Si las credenciales son correctas: Navega a "Lista de pedidos".<br/>
+Si la intención de los requisitos es que la app valide <em>antes</em>, y el formato fuera considerado inválido a pesar de ser de 4 números, debería mostrar error.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión (asumiendo credenciales válidas en API).</p>
+
+<p><b>Notas:</b><br/>
+Conflicto entre flexibilidad de la API y posibles restricciones deseadas en la UI móvil.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-5]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-5">Login: Campo &quot;Iniciar sesión&quot; permite inicio de sesión con caracteres no latinos/números (inválido), no muestra error.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10128-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-008</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación permite intentar e incluso completar un inicio de sesión si se ingresan caracteres no latinos o números en el campo "Iniciar sesión" (ej: "Usuari0ñ") y una contraseña válida, a pesar de que los requisitos especifican "Solo letras latinas". No se muestra la notificación "Usuario o contraseña no válido".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "Usuari0ñ" (con número y ñ) en el campo "Iniciar sesión".</li>
+	<li>Ingresar una contraseña válida para el usuario "Usuari0ñ" si existe en la API (ej: "1234").</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido" porque el nombre de usuario "Usuari0ñ" contiene caracteres no permitidos.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión si "Usuari0ñ" y la contraseña son válidas en la API. No se muestra la notificación de error por formato inválido.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-4]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-4">Login: Campo &quot;Iniciar sesión&quot; permite inicio de sesión con 13 caracteres (inválido largo), no muestra error.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10127-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-007</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación permite intentar e incluso completar un inicio de sesión si se ingresan 13 caracteres en el campo "Iniciar sesión" (ej: "UsuarioLargoX") y una contraseña válida, a pesar de que los requisitos especifican una longitud máxima de 10 caracteres. No se muestra la notificación "Usuario o contraseña no válido".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "UsuarioLargoX" (13 caracteres) en el campo "Iniciar sesión".</li>
+	<li>Ingresar una contraseña válida para el usuario "UsuarioLargoX" si existe en la API (ej: "1234").</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido" porque el nombre de usuario "UsuarioLargoX" tiene más de 10 caracteres.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión si "UsuarioLargoX" y la contraseña son válidas en la API. No se muestra la notificación de error por formato inválido.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-3]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-3"> Login: Campo &quot;Iniciar sesión&quot; permite inicio de sesión con 1 caracter (inválido corto), no muestra error.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10126-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    	<tr>
+
+		<td bgcolor="#f0f0f0" width="20%" valign="top">
+			<b>Entorno:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" colspan="3">
+            <p><b>Entorno:</b></p>
+
+<ul>
+	<li>Dispositivo: Pixel 6</li>
+	<li>SO: Android 16.0 ("Baklava")</li>
+</ul>
+
+		</td>
+	</tr>
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-006</p>
+
+<p><b>Descripción:</b><br/>
+La aplicación permite intentar e incluso completar un inicio de sesión si se ingresa 1 caracter en el campo "Iniciar sesión" (ej: "U") y una contraseña válida, a pesar de que los requisitos especifican una longitud mínima de 2 caracteres para este campo. No se muestra la notificación "Usuario o contraseña no válido".</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "U" (1 caracter) en el campo "Iniciar sesión".</li>
+	<li>Ingresar una contraseña válida para el usuario "U" si existe en la API (ej: "1234").</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Se muestra la notificación "Usuario o contraseña no válido" porque el nombre de usuario "U" tiene menos de 2 caracteres.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión si "U" y la contraseña son válidas en la API. No se muestra la notificación de error por formato inválido.</p>
+
+<hr />
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-2]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-2"> Login: Inicio de sesión exitoso con nombre de usuario de longitud máxima (10 caracteres) a pesar de posible restricción más estricta en requisitos.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10125-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-005</p>
+
+<p><b>Descripción:</b><br/>
+Al intentar iniciar sesión con un nombre de usuario de 10 caracteres latinos (ej: "UsuarioLog") y una contraseña válida correspondiente, la aplicación permite el inicio de sesión. Similar a AM-TC-LI-004, el problema radica en la falta de validación frontend que podría ser más restrictiva que la API, según la interpretación de los requisitos de la app móvil.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "UsuarioLog" (10 caracteres latinos) en el campo "Iniciar sesión".</li>
+	<li>Ingresar una contraseña válida para el usuario "UsuarioLog" (ej: "1234").</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Si las credenciales son correctas: Navega a "Lista de pedidos".<br/>
+Si los requisitos de la app móvil implicaran una validación más estricta que la API no contempla, debería haber un error previo.</p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión y navega a la "Lista de pedidos" (asumiendo credenciales válidas en API). No hay validación frontend aparente que impida el intento bajo las reglas de la app móvil.</p>
+
+<p><b>Notas:</b><br/>
+Misma observación que AM-TC-LI-004.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />
+<table class="tableBorder" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" width="100%" colspan="2" valign="top">
+                            <h3 class="formtitle">
+                        [MT-1]&nbsp;<a href="https://amluis.atlassian.net/browse/MT-1"> Login: Inicio de sesión exitoso con nombre de usuario de longitud mínima (2 caracteres) a pesar de posible restricción más estricta en requisitos.</a>
+            <span class="subText">
+               Creada: 08/jun/25                   &nbsp;Actualizada: 08/jun/25
+
+                                            </span>
+            </h3>
+        </td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Estado:</b></td>
+        <td width="80%">Tareas por hacer</td>
+    </tr>
+    <tr>
+        <td width="20%"><b>Proyecto:</b></td>
+        <td width="80%"><a href="https://amluis.atlassian.net/secure/BrowseProject.jspa?id=10074">Mobile tests</a></td>
+    </tr>
+
+        <tr>
+            <td><b>Componentes:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones afectadas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+
+        <tr>
+            <td><b>Versiones corregidas:</b></td>
+            <td>
+                            Ninguno
+                </td>
+    </tr>
+    
+    
+    </table>
+
+<br />
+<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td bgcolor="#f0f0f0" valign="top" width="20%">
+            <b>Tipo:</b>
+        </td>
+        <td bgcolor="#ffffff" valign="top"  width="30%" >
+            Error
+        </td>
+
+                    <td bgcolor="#f0f0f0">
+                <b>Prioridad:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap>
+                Medium
+            </td>
+            </tr>
+    <tr>
+                        <td bgcolor="#f0f0f0" valign="top" width="20%">
+                <b>Informador:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top"  width="30%" >
+                                        
+                
+        
+            <a class="user-hover" rel="712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                id="word_reporter_712020:a6e455e5-ec2c-410b-a4c8-36ebbb83f7d8"
+                href="https://amluis.atlassian.net/secure/ViewProfile.jspa?accountId=712020%3Aa6e455e5-ec2c-410b-a4c8-36ebbb83f7d8">
+                    luis Manco
+                </a>
+
+                            </td>
+        
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Persona asignada:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" nowrap  width="30%" >
+                                    sin asignar
+                            </td>
+            </tr>
+    	<tr>
+		<td bgcolor="#f0f0f0" width="20%">
+			<b>Resolución:</b>
+		</td>
+		<td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+            				Sin resolver
+                    </td>
+                    <td bgcolor="#f0f0f0" width="20%">
+                <b>Votos:</b>
+            </td>
+            <td bgcolor="#ffffff" valign="top" width="30%" nowrap>
+                0
+            </td>
+        
+    </tr>
+    
+        <tr>
+        <td bgcolor="#f0f0f0" width="20%">
+            <b>Etiquetas:</b>
+        </td>
+        <td id="labels-10124-value" class="value" bgcolor="#ffffff" valign="top" colspan="3" nowrap>
+                            Ninguno
+                    </td>
+    </tr>
+    
+    	<tr>
+        		<td bgcolor="#f0f0f0" width="20%"><b>Trabajo restante estimado:</b></td>
+        <td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Tiempo Trabajado:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+	</tr>
+    <tr>
+                <td bgcolor="#f0f0f0" width="20%"><b>Estimación original:</b></td>
+		<td bgcolor="#ffffff" valign="top" nowrap width="80%" colspan="3">
+                            Desconocido
+            		</td>
+    </tr>
+    
+    </table>
+
+
+
+    <br />
+
+    	<table class="grid" cellpadding="0" cellspacing="0" border="0" width="100%">
+            
+
+        
+    
+
+
+    
+</table>
+
+    <br/>
+
+    <table cellpadding="2" cellspacing="0" border="0" width="100%" align="center">
+    <tr>
+        <td bgcolor="#bbbbbb" width="1%" nowrap align="center">
+            &nbsp;<font color="#ffffff"><b>Descripción</b></font>&nbsp;
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    </table>
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+    <tr>
+        <td id="descriptionArea">
+            <p><b>Severidad:</b> Media</p>
+
+<p><b>ID del Caso de Prueba Original:</b> AM-TC-LI-004</p>
+
+<p><b>Descripción:</b><br/>
+Al intentar iniciar sesión con un nombre de usuario de 2 caracteres latinos (ej: "Us") y una contraseña válida correspondiente, la aplicación permite el inicio de sesión y navega a la "Lista de pedidos". Si bien esto podría ser un comportamiento esperado si las credenciales son correctas, los requisitos de la app móvil (página 18) especifican "Solo letras latinas. La longitud del texto es de 2 a 10 caracteres". El problema radica en que la API permite registrar usuarios con estos formatos, y la app móvil no parece aplicar una validación frontend que prevenga el intento o alerte al usuario si se planeaba una restricción más específica que la de la API.</p>
+
+<p><b>Pasos para Reproducir:</b></p>
+
+<ol>
+	<li>Estar en la pantalla "Inicio de sesión".</li>
+	<li>Ingresar "Us" (2 caracteres latinos) en el campo "Iniciar sesión".</li>
+	<li>Ingresar una contraseña válida para el usuario "Us" (ej: "1234").</li>
+	<li>Tocar el botón "Iniciar sesión".</li>
+</ol>
+
+
+<p><b>Resultado Esperado:</b><br/>
+Si las credenciales son correctas: Navega a "Lista de pedidos".<br/>
+Si la intención de los requisitos es que la app valide <em>antes</em> de enviar a la API y el formato fuera considerado inválido a pesar de ser de 2 caracteres (por alguna razón no explícita), debería mostrar error "Usuario o contraseña no válido".<br/>
+<em>Dado el texto actual "todas las toma como correcta ya que se pueden registrar en la api de esa manera", el fallo es que la app debería, según los requisitos, validar y potencialmente rechazar ANTES de que la API lo acepte, si las reglas de la app son más estrictas.</em></p>
+
+<p><b>Resultado Actual:</b><br/>
+La aplicación inicia sesión y navega a la "Lista de pedidos" (asumiendo que "Us" y "1234" son credenciales válidas en la API). No hay validación frontend aparente que impida el intento bajo las reglas de la app móvil.</p>
+
+<p><b>Notas:</b><br/>
+Conflicto entre flexibilidad de la API y posibles restricciones deseadas en la UI móvil. La app móvil permite el login porque la API lo permite, pero esto podría no alinearse con las reglas de validación del frontend definidas en los requisitos.</p>
+            <br/>
+        </td>
+    </tr>
+    </table>
+
+<hr class='fullcontent'><br /><br style='page-break-before:always;'/><br />Generado a las Thu Jul 10 18:56:33 UTC 2025 por luis Manco usando JIRA 1001.0.0-SNAPSHOT#100286-rev:ca1c7c92cb832b3b938cf8a450c9bbd89d631a8f.
+
+</body>
+</html>
