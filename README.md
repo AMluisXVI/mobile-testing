@@ -1,16 +1,17 @@
-# Mobile Testing — Urban Lunch
+<div align="center">
 
-[![Mobile Testing](https://img.shields.io/badge/Mobile-Android%20%7C%20Emulator-2E5FA3?style=flat-square)](./)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](./)
-[![Checks](https://img.shields.io/badge/Checks-34-blue?style=flat-square)](./)
-[![Pass Rate](https://img.shields.io/badge/Pass%20Rate-88%25-green?style=flat-square)](./)
-[![Bugs](https://img.shields.io/badge/Bugs%20Found-4-red?style=flat-square)](./)
+<img src=".github/readme/header.svg" width="100%" alt="Mobile Testing — Urban Lunch"/>
+
+[![Mobile Testing](https://img.shields.io/badge/Mobile-Android%20%7C%20Emulator-2E5FA3?style=flat-square&labelColor=000000)](./) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](./) [![Checks](https://img.shields.io/badge/Checks-34-58a6ff?style=flat-square&labelColor=000000)](./) [![Pass Rate](https://img.shields.io/badge/Pass%20Rate-88%25-3fb950?style=flat-square&labelColor=000000)](./) [![Bugs](https://img.shields.io/badge/Bugs%20Found-4-ff5f56?style=flat-square&labelColor=000000)](./)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | Manual mobile testing (Android) · Pruebas móviles manuales (Android) |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 6 |
@@ -19,9 +20,9 @@
 | **Result · Resultado** | 4 bugs (1 critical crash), 88% pass rate · 4 bugs (1 cierre crítico), 88% de aprobación |
 | **Skills · Habilidades** | Mobile test design, permissions and edge cases, severity assessment, bug reporting · Diseño de pruebas móviles, permisos y casos límite, severidad, reporte de bugs |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -115,9 +116,9 @@ UL-4 is the critical finding. A production app that crashes on a standard permis
 
 All bugs documented in `evidence/bug-reports/` with device environment, steps to reproduce, expected vs. actual.
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -211,10 +212,25 @@ UL-4 es el hallazgo crítico. Una app en producción que se cae por una denegaci
 
 Todos los bugs documentados en `evidence/bug-reports/` con entorno del dispositivo, pasos de reproducción, esperado vs. actual.
 
-## 📂 Deliverables · Entregables
+<a id="-deliverables--entregables"></a>
+<img src=".github/readme/s04.svg" width="100%" alt="Deliverables · Entregables"/>
+
 
 | File · Archivo | What it contains · Qué contiene |
 |---|---|
 | [`test-cases/Luis_Manco_Sprint6_Mobile_Testing_v1.xlsx`](test-cases/Luis_Manco_Sprint6_Mobile_Testing_v1.xlsx) | 34 checks with results · 34 comprobaciones con resultados |
 | [`evidence/bug-reports/Urban_Lunch_bugs_jira.doc`](evidence/bug-reports/Urban_Lunch_bugs_jira.doc) | Urban Lunch bug reports from Jira · Reportes de bugs de Urban Lunch en Jira |
 | [`evidence/bug-reports/Mobile_tests_bugs_jira.doc`](evidence/bug-reports/Mobile_tests_bugs_jira.doc) | Mobile test bug reports from Jira · Reportes de bugs de las pruebas móviles en Jira |
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
