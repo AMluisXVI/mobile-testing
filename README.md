@@ -8,6 +8,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | Manual mobile testing (Android) · Pruebas móviles manuales (Android) |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp, Sprint 6 |
+| **Tools · Herramientas** | Android Studio emulator (AVD), Jira, Excel |
+| **Scope · Alcance** | 34 functional checks in 5 groups · 34 comprobaciones funcionales en 5 grupos |
+| **Result · Resultado** | 4 bugs (1 critical crash), 88% pass rate · 4 bugs (1 cierre crítico), 88% de aprobación |
+| **Skills · Habilidades** | Mobile test design, permissions and edge cases, severity assessment, bug reporting · Diseño de pruebas móviles, permisos y casos límite, severidad, reporte de bugs |
+
 ---
 
 ## 🇺🇸 English
@@ -199,3 +210,11 @@ Cada sesión era completable en una sentada. Sin dependencias entre grupos.
 UL-4 es el hallazgo crítico. Una app en producción que se cae por una denegación de permiso estándar es un bloqueador de release. Atrapado durante las pruebas, no por los usuarios.
 
 Todos los bugs documentados en `evidence/bug-reports/` con entorno del dispositivo, pasos de reproducción, esperado vs. actual.
+
+## 📂 Deliverables · Entregables
+
+| File · Archivo | What it contains · Qué contiene |
+|---|---|
+| [`test-cases/Luis_Manco_Sprint6_Mobile_Testing_v1.xlsx`](test-cases/Luis_Manco_Sprint6_Mobile_Testing_v1.xlsx) | 34 checks with results · 34 comprobaciones con resultados |
+| [`evidence/bug-reports/Urban_Lunch_bugs_jira.doc`](evidence/bug-reports/Urban_Lunch_bugs_jira.doc) | Urban Lunch bug reports from Jira · Reportes de bugs de Urban Lunch en Jira |
+| [`evidence/bug-reports/Mobile_tests_bugs_jira.doc`](evidence/bug-reports/Mobile_tests_bugs_jira.doc) | Mobile test bug reports from Jira · Reportes de bugs de las pruebas móviles en Jira |
